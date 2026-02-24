@@ -1,0 +1,17 @@
+name: MGMC-Paper
+version: 1.0.0
+author: xfy2412
+main: ltd.opens.mg.paper.MGMCPlugin
+description: A Paper plugin to parse and execute MGMC blueprints
+api-version: 1.20
+
+commands:
+  mgmc:
+    description: MGMC plugin commands
+    usage: /mgmc <reload|list>
+    permission: mgmc.admin
+
+permissions:
+  mgmc.admin:
+    description: Allows access to MGMC admin commands
+    default: op

@@ -1,0 +1,10 @@
+# MGMC Paper 插件配置
+
+# 调试模式：设置为 true 时，会在单独的 debug.log 文件中记录详细信息
+debug: false
+
+# 蓝图目录：存放 .mgmcbp 文件的目录
+blueprints-dir: blueprints
+
+# 映射文件：事件到蓝图的映射配置文件
+mappings-file: mappings.json
