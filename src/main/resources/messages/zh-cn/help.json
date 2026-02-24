@@ -1,0 +1,129 @@
+{
+  "plugin": {
+    "name": "MGMC-Paper",
+    "version": "1.0-SNAPSHOT"
+  },
+  "commands": {
+    "mgmc": {
+      "usage": "mgmc <reload|list|menu|rule|group|help|test>",
+      "description": "MGMC-Paper 插件的主命令",
+      "subcommands": {
+        "reload": "重新加载蓝图和分组数据",
+        "list": "列出所有已加载的蓝图",
+        "menu": "打开蓝图管理菜单",
+        "rule": "进行规则有关的操作",
+        "group": "进行分组有关的操作",
+        "help": "显示指令的帮助信息",
+        "test": "运行性能测试"
+      }
+    },
+    "mgmc help": {
+      "usage": "mgmc help [command]",
+      "description": "显示指令的帮助信息",
+      "subcommands": {
+        "reload": "显示 reload 指令的帮助信息",
+        "list": "显示 list 指令的帮助信息",
+        "menu": "显示 menu 指令的帮助信息",
+        "rule": "显示 rule 指令的帮助信息",
+        "group": "显示 group 指令的帮助信息",
+        "test": "显示 test 指令的帮助信息"
+      }
+    },
+    "mgmc rule": {
+      "usage": "mgmc rule <new|delete|rename|list|set> [规则名] [玩家对象] [蓝图对象]",
+      "description": "进行规则有关的操作",
+      "subcommands": {
+        "new": "创建新规则",
+        "delete": "删除指定规则",
+        "rename": "重命名指定规则",
+        "list": "列出所有规则",
+        "set": "设置规则参数"
+      }
+    },
+    "mgmc rule new": {
+      "usage": "mgmc rule new [规则名]",
+      "description": "创建新规则，规则名可选",
+      "subcommands": {}
+    },
+    "mgmc rule delete": {
+      "usage": "mgmc rule delete <规则名或ID>",
+      "description": "删除指定的规则",
+      "subcommands": {}
+    },
+    "mgmc rule rename": {
+      "usage": "mgmc rule rename <规则名或ID> <新规则名>",
+      "description": "重命名指定的规则",
+      "subcommands": {}
+    },
+    "mgmc rule list": {
+      "usage": "mgmc rule list",
+      "description": "列出所有规则，按首字母顺序排序",
+      "subcommands": {}
+    },
+    "mgmc rule set": {
+      "usage": "mgmc rule set <规则名或ID> [玩家对象] [蓝图对象] [附加部分]",
+      "description": "设置规则参数，支持复杂的规则语法",
+      "subcommands": {
+        "#all": "指代全体成员",
+        "without": "剔除的成员，格式：集合{without[成员1,成员2]}",
+        "&": "添加更多集合，表并集",
+        "extra": "附加额外成员，格式：extra[player:玩家名,blueprint:蓝图名]"
+      }
+    },
+    "mgmc test": {
+      "usage": "mgmc test",
+      "description": "运行性能测试，测试规则解析和映射操作的性能",
+      "subcommands": {}
+    },
+    "mgmc group": {
+      "usage": "mgmc group <blueprint|player>",
+      "description": "进行分组有关的操作",
+      "subcommands": {
+        "blueprint": "进行蓝图分组有关的操作",
+        "player": "进行玩家分组有关的操作"
+      }
+    },
+    "mgmc group blueprint": {
+      "usage": "mgmc group blueprint <list|create|delete|rename|add|remove|view>",
+      "description": "进行蓝图分组有关的操作",
+      "subcommands": {
+        "list": "列出所有的蓝图分组",
+        "create": "创建蓝图分组",
+        "delete": "删除蓝图分组",
+        "rename": "重命名蓝图分组",
+        "add": "向蓝图分组添加蓝图",
+        "remove": "从蓝图分组移除蓝图",
+        "view": "查看蓝图分组内的蓝图"
+      }
+    },
+    "mgmc group player": {
+      "usage": "mgmc group player <list|create|delete|rename|add|remove|view>",
+      "description": "进行玩家分组有关的操作",
+      "subcommands": {
+        "list": "列出所有的玩家分组",
+        "create": "创建玩家分组",
+        "delete": "删除玩家分组",
+        "rename": "重命名玩家分组",
+        "add": "向玩家分组添加玩家",
+        "remove": "从玩家分组移除玩家",
+        "view": "查看玩家分组内的玩家"
+      }
+    },
+    "mgmc reload": {
+      "usage": "mgmc reload",
+      "description": "重新加载蓝图和分组数据",
+      "subcommands": {}
+    },
+    "mgmc list": {
+      "usage": "mgmc list",
+      "description": "列出所有已加载的蓝图及其状态",
+      "subcommands": {}
+    },
+    "mgmc menu": {
+      "usage": "mgmc menu",
+      "description": "打开蓝图管理菜单",
+      "subcommands": {}
+    },
+
+  }
+}

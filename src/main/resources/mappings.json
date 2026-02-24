@@ -1,0 +1,13 @@
+{
+  "mappings": {
+    "mgmc:on_break_block": [
+      "测试.json"
+    ],
+    "mgmc:on_player_join": [
+      "测试.json"
+    ],
+    "mgmc:on_entity_death": [
+      "测试.json"
+    ]
+  }
+}
